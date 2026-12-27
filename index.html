@@ -70,7 +70,51 @@ select{background:#1b120d;color:var(--ink);border-color:var(--line)}
 .prototype-card{box-shadow:0 15px 45px #0008}
 .dashboard-link{border-color:var(--line);background:linear-gradient(120deg,#1b120d,#302015)}
 .dashboard-link p{color:var(--muted)}
-\n</style></head><body><div class="wrap">
+\n
+/* FINAL BROWN + GOLD OVERRIDES */
+:root{--green:#9B6538;--lime:#E0B77C;--cream:#17110D;--paper:#241912;--ink:#F3E5D2;--muted:#C0A88F;--line:#503724;--dark:#120D09}
+body{background:var(--cream);color:var(--ink)}
+.links,footer{color:var(--muted)}
+.brand,h1,h2,h3{color:var(--ink)}
+.mark,.btn,.run{background:var(--green);color:#F3E5D2}
+.btn.alt{background:transparent;border-color:var(--line);color:var(--lime)}
+.eyebrow,.green,.prototype-label,.footbrand{color:var(--lime)}
+.lead,.head p,.feature p,.prototype-info p,.aboutcopy p,.dashboard-link p{color:var(--muted)}
+.art{background:radial-gradient(circle at center,#503724 0 24%,transparent 25%),#1b120d;border-color:var(--line)}
+.orbit,.orbit:after{border-color:#805638}
+.sticker{background:#2b1d14;border-color:var(--line);color:var(--ink)}
+.sticker small,.stat span,.stat small,.note,.real-note{color:var(--muted)}
+.s3{background:var(--lime);color:#24150c}
+.ticker{background:#3b2517;color:var(--ink)}
+.ticker b{color:var(--lime)}
+.stat,.feature,.panel,.prototype-card{background:var(--paper);border-color:var(--line)}
+.stat strong{color:var(--lime)}
+.ico,.tags span{background:#3a281b;color:var(--lime)}
+.tags span{border:1px solid var(--line)}
+.darkbox{background:var(--dark);border:1px solid var(--line);color:var(--ink)}
+.darkbox .head p,.step p{color:var(--muted)}
+.step{background:#24170f;border-color:var(--line)}
+.step b{color:var(--lime)}
+.panel label{color:var(--muted)}
+select{background:#1b120d;color:var(--ink);border-color:var(--line)}
+.output{background:#302015}
+.scanbox{background:#1b120d;border-color:#805638}
+.scanline{background:var(--lime);box-shadow:0 0 12px #E0B77C}
+.outrow{border-color:var(--line)}
+.outrow b{color:var(--lime)}
+.aboutart{background:#2b1d14;border:1px solid var(--line)}
+.chips span{background:#3a281b;color:var(--ink)}
+.cta{background:var(--lime);color:#24150c}
+.cta h2{color:#24150c}
+.cta p{color:#503724}
+.cta .btn{background:#24150c;color:#F3E5D2}
+.prototype-card img,.prototype-card video{background:#120D09}
+.prototype-info{background:var(--paper)}
+.prototype-card{box-shadow:0 15px 45px #0008}
+.dashboard-link{border-color:var(--line);background:linear-gradient(120deg,#1b120d,#302015)}
+@media(max-width:760px){.dashboard-link{display:block;padding:22px}.dashboard-link .btn{margin-top:10px}}
+
+</style></head><body><div class="wrap">
 <nav><a class="brand" href="#"><span class="mark">🥔</span> SpudSence AI</a><div class="links"><a href="#intelligence">Intelligence</a><a href="#technology">Technology</a><a href="#process">How it works</a><a href="#prototype">Our prototype</a><a href="#demo">Interactive demo</a><a href="dashboard.html">Test dashboard</a><a href="#mission">Our mission</a></div><a class="btn" href="dashboard.html">Open test dashboard ↗</a></nav>
 <header class="hero"><div><div class="eyebrow">AI × AGRICULTURE × FOOD QUALITY</div><h1>SEE BEYOND<br>THE <span class="green">SURFACE.</span></h1><p class="lead">Meet SpudSence AI — an intelligent potato inspection and sorting concept combining computer vision and sensor-assisted measurements to support smarter quality grading.</p><div class="actions"><a class="btn" href="#technology">Discover the technology ↗</a><a class="btn alt" href="#demo">Try the interactive demo</a></div><p class="note">SMARTER INSPECTION ✦ EARLY DEFECT SCREENING ✦ AUTOMATED GRADING</p></div>
 <div class="art"><div class="orbit"></div><div class="potato p1"></div><div class="potato p2"></div><div class="potato p3"></div><div class="potato p4"></div><div class="potato p5"></div><div class="potato p6"></div><div class="sticker s1">360° VISION<small>Multi-angle inspection</small></div><div class="sticker s2">AI GRADING<small>Three quality categories</small></div><div class="sticker s3">FARM TECH ✳</div></div></header></div>
@@ -87,7 +131,7 @@ select{background:#1b120d;color:var(--ink);border-color:var(--line)}
 </div></section>
 <section id="process"><div class="darkbox"><div class="head"><div><div class="num" style="color:#c9e36b">03 / THE PROCESS</div><h2>FROM POTATO<br>TO PREDICTION.</h2></div><p>A simple inspection journey: identify the object, collect signals, evaluate the sample, then determine its sorting route.</p></div><div class="steps"><div class="step"><b>STEP 01</b><h3>Detect</h3><p>Camera checks whether the incoming object is a potato or a foreign item.</p></div><div class="step"><b>STEP 02</b><h3>Inspect</h3><p>Images and available sensor readings are collected under defined conditions.</p></div><div class="step"><b>STEP 03</b><h3>Classify</h3><p>The model evaluates input features and proposes a quality grade.</p></div><div class="step"><b>STEP 04</b><h3>Sort</h3><p>The controller can direct the item to its assigned output channel.</p></div></div></div></section>
 
-<section id="prototype"><div class="head"><div><div class="num">04 / THE REAL PROTOTYPE</div><h2>BUILT, TESTED<br>& MOVING.</h2></div><p>Here is the physical conveyor prototype from our workshop, shown in its actual build and during a motion test.</p></div><div class="prototype-grid"><article class="prototype-card"><img src="assets/prototype-build.webp" alt="Actual SpudSence AI prototype conveyor during assembly"><div class="prototype-info"><div class="prototype-label">THE BUILD</div><h3>Our physical sorting prototype</h3><p>The conveyor assembly, rotating roller section and mechanical sorting components developed for the SpudSence AI project.</p></div></article><article class="prototype-card"><video controls playsinline preload="metadata" poster="assets/prototype-running.webp"><source src="assets/prototype-test.mp4" type="video/mp4">Your browser does not support the video tag.</video><div class="prototype-info"><div class="prototype-label">MOTION TEST</div><h3>See the conveyor in action</h3><p>Original workshop footage showing the conveyor mechanism running. This clip demonstrates mechanical motion, not a verified AI grading result.</p></div></article></div><p class="real-note">Media note: these are photographs and video from the project prototype. Performance claims and grading accuracy should be added only after measured validation.</p></section>
+<section id="prototype"><div class="head"><div><div class="num">04 / THE REAL PROTOTYPE</div><h2>BUILT, TESTED<br>& MOVING.</h2></div><p>Here is the physical conveyor prototype from our workshop, shown in its actual build and during a motion test.</p></div><div class="prototype-grid"><article class="prototype-card"><img src="prototype-build.webp" alt="Actual SpudSence AI prototype conveyor during assembly"><div class="prototype-info"><div class="prototype-label">THE BUILD</div><h3>Our physical sorting prototype</h3><p>The conveyor assembly, rotating roller section and mechanical sorting components developed for the SpudSence AI project.</p></div></article><article class="prototype-card"><video controls playsinline preload="metadata" poster="prototype-running.webp"><source src="prototype-test.mp4" type="video/mp4">Your browser does not support the video tag.</video><div class="prototype-info"><div class="prototype-label">MOTION TEST</div><h3>See the conveyor in action</h3><p>Original workshop footage showing the conveyor mechanism running. This clip demonstrates mechanical motion, not a verified AI grading result.</p></div></article></div><p class="real-note">Media note: these are photographs and video from the project prototype. Performance claims and grading accuracy should be added only after measured validation.</p></section>
 <section class="dashboard-link"><div><div class="num">CONNECTED EXPERIENCE</div><h2>FROM PROJECT STORY<br>TO LIVE TEST VIEW.</h2><p>Explore the marketing overview, then open the interactive prototype testing dashboard in the same website package.</p></div><a class="btn" href="dashboard.html">Launch test dashboard ↗</a></section>
 <section id="demo"><div class="head"><div><div class="num">05 / INTERACTIVE EXPERIENCE</div><h2>MEET THE<br>GRADING LOGIC.</h2></div><p>Choose a sample profile to preview how the interface explains a possible classification. This is an educational simulation, not a live diagnosis.</p></div><div class="sim"><div class="panel"><div class="eyebrow">SAMPLE CONFIGURATOR</div><label for="sample">Choose a sample profile</label><select id="sample"><option value="foreign">Foreign object · not a potato</option><option value="c">Potato · visible major defects</option><option value="b">Potato · minor surface defects</option><option value="a">Potato · visually sound</option></select><label for="lighting">Inspection lighting</label><select id="lighting"><option>Controlled lighting</option><option>Variable lighting (demo note)</option></select><button class="run" id="analyze">Analyze sample ↗</button><p class="note">The selected profile drives a prewritten demo outcome. No camera, physical sensor or AI model is connected to this webpage.</p></div>
 <div class="panel output"><h3>Sample inspection preview</h3><div class="scanbox" id="scanbox"><span class="spud" id="spud">🥔</span><div class="scanline"></div></div><div class="outrow"><span>Object detection</span><b id="det">Awaiting analysis</b></div><div class="outrow"><span>Visual profile</span><b id="profile">—</b></div><div class="outrow"><span>Suggested route</span><b id="route">—</b></div><div class="outrow"><span>AI output</span><b id="grade">—</b></div><p class="note" id="simnote">Select a sample profile and press Analyze sample to see the demo flow.</p></div></div></section>
